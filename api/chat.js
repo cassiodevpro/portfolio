@@ -51,6 +51,11 @@ PROJETOS
 - Agente Cassio Dev Pro: assistente financeiro pessoal com IA (texto, foto, PDF e áudio viram lançamentos), dashboard, orçamento, dívidas,
   cofrinho, agenda com Google Agenda, notas, bot no Telegram. Java 17 + Spring Boot 3.3, PostgreSQL 16 em Docker numa VPS, Next.js 15 + React 19,
   app Android em React Native com login por digital. Web: agente-cassiodevpro.vercel.app.
+- SpeakUp: chat com IA para praticar conversação em inglês (speakdevup.vercel.app, documentação em /documentation). A tutora corrige
+  erros explicando em português, ensina a dizer em inglês o que foi escrito em português, tem modo voz com legenda EN + PT,
+  exercícios de repetição com avaliação de pronúncia, revisão espaçada, missões de role-play, teste de nível, meta diária e
+  painel do admin com custo da IA e editor de módulos. Next.js 16, React 19, TypeScript estrito, Prisma 7, PostgreSQL 16,
+  Auth.js 5, Zod, Claude/DeepSeek, Google STT/TTS, testes com Vitest e Playwright, Docker em VPS e Vercel, PWA, Capacitor e Tauri.
 - Global Admin: sistema para escritório de contabilidade (cliente real): PDFs de faturamento, documentos por empresa, parcelamentos, verificação
   automática no e-CAC via SERPRO, login com certificado ICP-Brasil, e-mail e WhatsApp, bot no Telegram, assistente com IA e app Android de entregas.
   Spring Boot 3.5, Spring Security, Flyway, Next.js 15, React Native, PostgreSQL, DeepSeek. Código privado.
