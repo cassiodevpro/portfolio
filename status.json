@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T11:37:38.331Z",
+  "checkedAt": "2026-12-19T16:39:10.478Z",
   "sites": [
     {
       "id": "agente-financeiro",
@@ -7,7 +7,7 @@
       "url": "https://agente-cassiodevpro.vercel.app",
       "up": true,
       "code": 200,
-      "ms": 1353
+      "ms": 1344
     },
     {
       "id": "agente-financeiro-api",
@@ -15,7 +15,7 @@
       "url": "https://129-121-55-185.sslip.io:8447/actuator/health",
       "up": true,
       "code": 200,
-      "ms": 767
+      "ms": 716
     },
     {
       "id": "agente-financeiro-docs",
@@ -23,7 +23,7 @@
       "url": "https://dev-cassiodevpro.vercel.app",
       "up": true,
       "code": 200,
-      "ms": 392
+      "ms": 232
     },
     {
       "id": "speakup",
@@ -31,7 +31,7 @@
       "url": "https://speakdevup.vercel.app/api/health",
       "up": true,
       "code": 200,
-      "ms": 2633
+      "ms": 2638
     },
     {
       "id": "global-admin-docs",
@@ -39,7 +39,7 @@
       "url": "https://doc-global-cont.vercel.app",
       "up": true,
       "code": 200,
-      "ms": 498
+      "ms": 126
     },
     {
       "id": "pet-adaca",
@@ -47,7 +47,7 @@
       "url": "https://danilo-pet.vercel.app",
       "up": true,
       "code": 200,
-      "ms": 493
+      "ms": 425
     },
     {
       "id": "job-hunter",
@@ -55,7 +55,7 @@
       "url": "https://frontend-two-pi-41.vercel.app",
       "up": true,
       "code": 200,
-      "ms": 1493
+      "ms": 1450
     },
     {
       "id": "sojesussalva",
@@ -63,7 +63,7 @@
       "url": "https://adssojesussalva-b03fa.web.app",
       "up": true,
       "code": 200,
-      "ms": 452
+      "ms": 276
     },
     {
       "id": "facilito",
@@ -71,7 +71,7 @@
       "url": "https://projetoleo.vercel.app",
       "up": true,
       "code": 200,
-      "ms": 497
+      "ms": 433
     },
     {
       "id": "hiragana",
@@ -79,7 +79,7 @@
       "url": "https://projeto-japao.vercel.app",
       "up": true,
       "code": 200,
-      "ms": 671
+      "ms": 566
     },
     {
       "id": "convite",
@@ -87,7 +87,7 @@
       "url": "https://convite-aniversario-ebon-three.vercel.app",
       "up": true,
       "code": 200,
-      "ms": 784
+      "ms": 618
     }
   ]
 }
